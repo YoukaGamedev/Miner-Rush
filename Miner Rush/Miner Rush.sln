@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Play.Games", "Google.Play.Games.csproj", "{300FF874-E532-E835-1615-390265D2D41C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{8FF14A39-CDF3-D5C1-9EB0-FD9F8B6380D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{BEDBD4B1-DF3A-E46A-CDD1-57A3CD5D9FEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Play.Games.Editor", "Google.Play.Games.Editor.csproj", "{96F11FAD-C8E9-5F3A-3632-0E177E8C9296}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoogleMobileAds.Editor", "GoogleMobileAds.Editor.csproj", "{25887FB4-9BFC-977E-C607-CB54782E9EFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NativeShare.Runtime", "NativeShare.Runtime.csproj", "{DEE4FD09-7D8D-1D08-62F5-DDB691F98CCB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NativeShare.Editor", "NativeShare.Editor.csproj", "{4F22ABC3-447C-DBF3-7EC5-81BDCD6BFBEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{300FF874-E532-E835-1615-390265D2D41C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{300FF874-E532-E835-1615-390265D2D41C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{300FF874-E532-E835-1615-390265D2D41C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{300FF874-E532-E835-1615-390265D2D41C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FF14A39-CDF3-D5C1-9EB0-FD9F8B6380D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FF14A39-CDF3-D5C1-9EB0-FD9F8B6380D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FF14A39-CDF3-D5C1-9EB0-FD9F8B6380D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FF14A39-CDF3-D5C1-9EB0-FD9F8B6380D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEDBD4B1-DF3A-E46A-CDD1-57A3CD5D9FEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEDBD4B1-DF3A-E46A-CDD1-57A3CD5D9FEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEDBD4B1-DF3A-E46A-CDD1-57A3CD5D9FEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEDBD4B1-DF3A-E46A-CDD1-57A3CD5D9FEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96F11FAD-C8E9-5F3A-3632-0E177E8C9296}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96F11FAD-C8E9-5F3A-3632-0E177E8C9296}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96F11FAD-C8E9-5F3A-3632-0E177E8C9296}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96F11FAD-C8E9-5F3A-3632-0E177E8C9296}.Release|Any CPU.Build.0 = Release|Any CPU
+		{25887FB4-9BFC-977E-C607-CB54782E9EFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25887FB4-9BFC-977E-C607-CB54782E9EFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25887FB4-9BFC-977E-C607-CB54782E9EFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25887FB4-9BFC-977E-C607-CB54782E9EFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEE4FD09-7D8D-1D08-62F5-DDB691F98CCB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEE4FD09-7D8D-1D08-62F5-DDB691F98CCB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEE4FD09-7D8D-1D08-62F5-DDB691F98CCB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEE4FD09-7D8D-1D08-62F5-DDB691F98CCB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F22ABC3-447C-DBF3-7EC5-81BDCD6BFBEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F22ABC3-447C-DBF3-7EC5-81BDCD6BFBEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F22ABC3-447C-DBF3-7EC5-81BDCD6BFBEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F22ABC3-447C-DBF3-7EC5-81BDCD6BFBEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
